@@ -102,3 +102,11 @@ data:
 ## 免责声明
 
 本项目为个人自用集成，与杭州市燃气集团有限公司及其下属公司无任何隶属或授权关系；接口基于其公开页面行为整理，可能随官方服务调整而变化。仅用于个人家庭能源监控，请勿用于商业用途。
+
+## 留言与反馈
+
+仓库已开启讨论区，欢迎在下方留言（使用问题、适配需求、使用体验等均可）：
+
+- 💬 [Discussions 留言板](https://github.com/dgtwolf/hzgas/discussions)（Q&A 提问 / Ideas 建议 / General 闲聊）
+- 🐛 [Issues](https://github.com/dgtwolf/hzgas/issues)：提交 bug 或接口变更报告（请附区域公司、报错日志，勿贴户号和表号）
+- ⭐ 如果对你有帮助，欢迎点个 Star
