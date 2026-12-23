@@ -1,0 +1,26 @@
+query_daily_usage:
+  name: 查询每日用气
+  description: 按指定日期或日期区间查询每日用气，返回逐日日期、用气量、读数与状态。
+  target:
+    entity:
+      domain: sensor
+      integration: hzgas
+  fields:
+    date:
+      name: 日期
+      description: 查询单日，格式 YYYY-MM-DD。
+      example: "2026-12-19"
+      selector:
+        date:
+    start_date:
+      name: 开始日期
+      description: 查询区间的开始日期，格式 YYYY-MM-DD。
+      example: "2026-12-01"
+      selector:
+        date:
+    end_date:
+      name: 结束日期
+      description: 查询区间的结束日期，格式 YYYY-MM-DD。
+      example: "2026-12-20"
+      selector:
+        date:

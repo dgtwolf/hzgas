@@ -1,0 +1,80 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Hangzhou Gas Group",
+        "description": "Select your gas company and enter the account number. No login required.",
+        "data": {
+          "company": "Gas company",
+          "user_no": "Gas account number",
+          "scan_interval_hours": "Update interval (hours)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect to this company's service, or the account number is incorrect",
+      "invalid_account": "No user information found for this account number",
+      "unknown": "Unknown error"
+    },
+    "abort": {
+      "already_configured": "This account is already configured"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Switch gas company / settings",
+        "description": "Switching company immediately reloads data from the new company's domain and orgId.",
+        "data": {
+          "company": "Gas company",
+          "scan_interval_hours": "Update interval (hours)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "gas_meter_reading": {
+        "name": "Gas meter reading"
+      },
+      "latest_bill_usage": {
+        "name": "Latest period usage"
+      },
+      "latest_bill_amount": {
+        "name": "Latest bill amount"
+      },
+      "unpaid_amount": {
+        "name": "Unpaid amount"
+      },
+      "balance": {
+        "name": "Account balance"
+      },
+      "current_gas_price": {
+        "name": "Current gas price"
+      },
+      "daily_usage": {
+        "name": "Daily gas usage"
+      }
+    }
+  },
+  "services": {
+    "query_daily_usage": {
+      "name": "Query daily gas usage",
+      "description": "Query daily gas usage for one date or a date range; returns per-day date, usage, reading and status.",
+      "fields": {
+        "date": {
+          "name": "Date",
+          "description": "Single day to query, format YYYY-MM-DD."
+        },
+        "start_date": {
+          "name": "Start date",
+          "description": "First day of the range, format YYYY-MM-DD."
+        },
+        "end_date": {
+          "name": "End date",
+          "description": "Last day of the range, format YYYY-MM-DD."
+        }
+      }
+    }
+  }
+}

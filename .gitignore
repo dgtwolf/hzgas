@@ -1,0 +1,24 @@
+# Python 缓存与构建产物
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
+
+# 临时/工作目录（测试依赖、草稿、下载素材）
+.tmp/
+
+# 本地环境与密钥
+.env
+.venv/
+venv/
+*.pem
+*.key
+*.p12
+
+# 系统文件
+.DS_Store
+Thumbs.db
